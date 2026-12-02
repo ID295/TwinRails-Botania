@@ -80,7 +80,6 @@
     "VibrationSystemListenerMixin",
     "WitherEntityAccessor",
     "datafixers.ChunkStorageMixin",
-    "datafixers.DataFixersMixin",
     "datafixers.ItemStackComponentizationFixMixin",
     "datafixers.V1460Mixin",
     "datafixers.V3818_3Mixin"
